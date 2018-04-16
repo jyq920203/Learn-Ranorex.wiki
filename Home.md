@@ -1,1 +1,3 @@
-Welcome to the Learn-Ranorex wiki!
+# 关于Learn-Ranorex
+在这里记录了一些我学习Ranorex的一些记录，希望对别的使用该工具的人有一些帮助。
+这里也会记录一些我查阅的资料，对我有帮助的资料，希望能够带给我启发的同时帮助到别的一些朋友。
